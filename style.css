@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: white;
+}
+
+.container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+.word {
+  position: absolute;
+  font-size: 50px;
+  color: #5c4dff;
+  text-shadow: 0 0 10px #624dff;
+  animation: float 6s linear infinite;
+  opacity: 0;
+}
+
+/* Floating animation */
+@keyframes float {
+  0% {
+    transform: translateY(100vh) translateX(0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-20vh) translateX(50px);
+    opacity: 0;
+  }
+}
+
+.play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  
+  color: white;
+  background: linear-gradient(45deg, #ff4da6, #5c4dff);
+  border: none;
+  border-radius: 30px;
+  
+  cursor: pointer;
+  transition: 0.3s;
+  
+  box-shadow: 0 0 10px #ff4da6, 0 0 30px #5c4dff;
+}
+
+/* hover effect */
+.play-btn:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+  box-shadow: 0 0 20px #ff4da6, 0 0 50px #5c4dff;
+}
+
+/* click effect */
+.play-btn:active {
+  transform: translate(-50%, -50%) scale(0.95);
+}
+
+img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+/* Different positions + delays */
+.w1 { left: 10%; animation-delay: 0s; }
+.w2 { left: 20%; animation-delay: 1s; }
+.w3 { left: 30%; animation-delay: 2s; }
+.w4 { left: 40%; animation-delay: 3s; }
+.w5 { left: 50%; animation-delay: 1.5s; }
+.w6 { left: 60%; animation-delay: 2.5s; }
+.w7 { left: 70%; animation-delay: 0.5s; }
+.w8 { left: 80%; animation-delay: 3.5s; }
